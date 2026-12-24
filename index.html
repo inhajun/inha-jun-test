@@ -35,8 +35,8 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 /* 공유 리더보드를 활성화하려면 아래 두 값을 Supabase 프로젝트 정보로 채우세요. */
-const SUPABASE_URL = "YOUR_SUPABASE_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL = "https://ubpacmtynyovahqqsnrc.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_ZrJ1E0ot1QKt6w3P6t083w_s5BBmAZf";
 const supabaseReady = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_") && window.supabase;
 const db = supabaseReady ? window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY) : null;
 
