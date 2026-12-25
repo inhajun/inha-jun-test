@@ -204,7 +204,8 @@ function renderPage(){
   ?"제출하고 결과 보기"
   :"다음으로 넘어가기";
 
- updateNext();
+updateNext();
+window.scrollTo({top: 0, behavior: "smooth"});
 }
 
 function updateNext(){
