@@ -273,6 +273,21 @@ async function submitResult(name,userAnswers){
  };
 }
 
+$("submitBtn").onclick = async () => {
+  const btn = $("submitBtn");
+
+  if (btn.disabled) return;
+
+  btn.disabled = true;
+  btn.textContent = "제출 중... 잠시 기다려 주세요.";
+
+  await finish();
+
+  if (!completed) {
+    btn.disabled = false;
+    btn.textContent = "제출하기";
+  }
+};  
 async function finish(){
  const result=await submitResult(nickname,answers);
 
