@@ -29,6 +29,16 @@
 <div class="qtop"><span class="eyebrow" id="pageLabel">QUESTION</span><span class="qnum" id="pageCount"></span></div><h2 class="section-title">인하준 친구 테스트</h2><div class="progress"><i id="progressBar" style="width:0%"></i></div>
 <div id="questions"></div><p class="footnote" id="pageHint"></p><div class="btn-row"><button class="btn secondary" id="prevBtn">이전</button><button class="btn primary" id="nextBtn" disabled>넘어가기</button></div>
 </div></section>
+<section id="submitScreen" class="result hidden">
+  <div class="panel center">
+    <div class="eyebrow">TEST COMPLETED</div>
+    <h1>모든 문제를 풀었습니다!</h1>
+    <p class="hint" style="margin:20px 0 28px;font-weight:800;color:#b42318;font-size:1.05rem;">
+      제출하기 버튼은 한 번만 누르고 기다려 주세요.
+    </p>
+    <button class="btn primary" id="submitBtn">제출하기</button>
+  </div>
+</section> 
 <section id="resultScreen" class="result hidden"><div class="panel"><div id="resultBadge" class="eyebrow"></div><h1 id="resultTitle"></h1><div class="score" id="resultScore"></div><p class="message" id="resultMessage"></p><p class="hint" id="resultHint"></p><div class="btn-row"><button class="btn" id="retryBtn">다시 시도하기</button><button class="btn secondary" id="leaderBtn">리더보드 보기</button></div></div></section>
 <section id="leaderScreen" class="hidden"><div class="panel"><div class="eyebrow">LEADERBOARD</div><h2 class="section-title">인하준 친구 명예의 전당</h2><p class="hint">테스트 완료 점수 순위</p><div id="leaderRows"></div><p class="status" id="leaderStatus"></p><div class="btn-row"><button class="btn secondary" id="leaderBack">돌아가기</button><button class="btn primary" id="leaderRetry">테스트하기</button></div></div></section>
 </main>
@@ -94,7 +104,7 @@ const questions = [
 ];
 let nickname="",answers={},page=0,score=0,completed=false,fromResult=false;
 const $=id=>document.getElementById(id);
-const screens=["home","nameScreen","quizScreen","resultScreen","leaderScreen"];
+const screens=["home","nameScreen","quizScreen","submitScreen","resultScreen","leaderScreen"];
 
 function show(id){
  screens.forEach(s=>$(s).classList.toggle("hidden",s!==id));
