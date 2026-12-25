@@ -233,12 +233,12 @@ $("prevBtn").onclick=()=>{
 };
 
 $("nextBtn").onclick=()=>{
- if(page<groups.length-1){
-  page++;
-  renderPage();
- }else{
-  finish();
- }
+  if(page<groups.length-1){
+    page++;
+    renderPage();
+  }else{
+    show("submitScreen");
+  }
 };
 
 async function submitResult(name,userAnswers){
